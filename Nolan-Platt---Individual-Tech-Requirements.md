@@ -2,6 +2,12 @@
 
 Role: Team Leader & Deployment Manager 
 
+![](https://i.imgur.com/eJfgJSV.png)
+- 48 commits
+- 3,208 lines added
+- 507 lines deleted
+- #1 in commits 
+
 **Table with Tangibles**
 Task | Tangibles | 
 ------ | --------------------- |
